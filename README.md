@@ -6,6 +6,15 @@ A minimal macOS music player built with SwiftUI. Local library, playlists, favor
 
 ---
 
+## Download
+
+**[⬇ ATRI-1.0.0.zip](https://github.com/maxretri/ATRI/releases/download/v1.0.0/ATRI-1.0.0.zip)** — macOS 14+, 303 KB
+
+1. Unzip and drag **ATRI.app** to your Applications folder
+2. First launch: **right-click → Open** (one-time Gatekeeper prompt, app is unsigned)
+
+---
+
 ## Features
 
 - **Local library** — point ATRI at any folder (mp3, flac, aac, wav, m4a, ogg)
